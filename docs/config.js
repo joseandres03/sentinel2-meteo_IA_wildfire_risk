@@ -11,17 +11,17 @@ const configWeb = {
                     -17.085678399275903
                 ]
             ],
-            "fecha_sat": "2026-11-28",
-            "n_parches": 2002,
-            "riesgo_max": 0.4483,
+            "fecha_sat": "2026-11-30",
+            "n_parches": 1999,
+            "riesgo_max": 0.4733,
             "tiempos": {
-                "descarga_satelite_s": 18.7,
+                "descarga_satelite_s": 20.5,
                 "preprocesado_s": 1.0,
                 "descarga_meteo_s": 0.2,
-                "inferencia_s": 1.2,
-                "exportacion_s": 1.6
+                "inferencia_s": 1.3,
+                "exportacion_s": 1.9
             },
-            "actualizado": "2026-11-30 06:24"
+            "actualizado": "2026-12-01 14:28"
         },
         "Tenerife": {
             "bounds": [
@@ -34,17 +34,17 @@ const configWeb = {
                     -16.10359428244968
                 ]
             ],
-            "fecha_sat": "2026-11-25",
-            "n_parches": 17050,
-            "riesgo_max": 0.4744,
+            "fecha_sat": "2026-11-30",
+            "n_parches": 17570,
+            "riesgo_max": 0.4661,
             "tiempos": {
-                "descarga_satelite_s": 81.9,
-                "preprocesado_s": 3.1,
-                "descarga_meteo_s": 0.2,
-                "inferencia_s": 6.6,
-                "exportacion_s": 11.9
+                "descarga_satelite_s": 149.7,
+                "preprocesado_s": 3.4,
+                "descarga_meteo_s": 0.1,
+                "inferencia_s": 7.7,
+                "exportacion_s": 17.5
             },
-            "actualizado": "2026-11-30 06:24"
+            "actualizado": "2026-12-01 14:28"
         },
         "Gran Canaria": {
             "bounds": [
@@ -57,17 +57,17 @@ const configWeb = {
                     -15.358368388662361
                 ]
             ],
-            "fecha_sat": "2026-11-29",
-            "n_parches": 7210,
-            "riesgo_max": 0.4672,
+            "fecha_sat": "2026-11-30",
+            "n_parches": 7613,
+            "riesgo_max": 0.4646,
             "tiempos": {
-                "descarga_satelite_s": 100.6,
-                "preprocesado_s": 1.7,
-                "descarga_meteo_s": 0.2,
-                "inferencia_s": 2.6,
-                "exportacion_s": 5.2
+                "descarga_satelite_s": 45.8,
+                "preprocesado_s": 1.9,
+                "descarga_meteo_s": 0.1,
+                "inferencia_s": 3.2,
+                "exportacion_s": 6.9
             },
-            "actualizado": "2026-11-30 06:24"
+            "actualizado": "2026-12-01 14:28"
         },
         "La Palma": {
             "bounds": [
@@ -80,17 +80,17 @@ const configWeb = {
                     -17.709141528583167
                 ]
             ],
-            "fecha_sat": "2026-11-28",
-            "n_parches": 4162,
-            "riesgo_max": 0.452,
+            "fecha_sat": "2026-11-30",
+            "n_parches": 4099,
+            "riesgo_max": 0.4474,
             "tiempos": {
-                "descarga_satelite_s": 65.8,
+                "descarga_satelite_s": 59.5,
                 "preprocesado_s": 1.2,
                 "descarga_meteo_s": 0.2,
-                "inferencia_s": 1.6,
-                "exportacion_s": 2.8
+                "inferencia_s": 1.9,
+                "exportacion_s": 3.7
             },
-            "actualizado": "2026-11-30 06:24"
+            "actualizado": "2026-12-01 14:28"
         },
         "El Hierro": {
             "bounds": [
@@ -103,17 +103,17 @@ const configWeb = {
                     -17.87368851599253
                 ]
             ],
-            "fecha_sat": "2026-11-28",
-            "n_parches": 2469,
-            "riesgo_max": 0.4317,
+            "fecha_sat": "2026-11-30",
+            "n_parches": 2452,
+            "riesgo_max": 0.4405,
             "tiempos": {
-                "descarga_satelite_s": 50.6,
+                "descarga_satelite_s": 100.6,
                 "preprocesado_s": 1.0,
                 "descarga_meteo_s": 0.2,
-                "inferencia_s": 1.3,
-                "exportacion_s": 1.6
+                "inferencia_s": 1.4,
+                "exportacion_s": 2.1
             },
-            "actualizado": "2026-11-30 06:24"
+            "actualizado": "2026-12-01 14:28"
         },
         "Lanzarote": {
             "bounds": [
@@ -128,15 +128,15 @@ const configWeb = {
             ],
             "fecha_sat": "2026-11-29",
             "n_parches": 6676,
-            "riesgo_max": 0.4904,
+            "riesgo_max": 0.4963,
             "tiempos": {
-                "descarga_satelite_s": 54.8,
+                "descarga_satelite_s": 83.2,
                 "preprocesado_s": 1.8,
-                "descarga_meteo_s": 0.1,
-                "inferencia_s": 2.7,
-                "exportacion_s": 5.1
+                "descarga_meteo_s": 0.2,
+                "inferencia_s": 2.9,
+                "exportacion_s": 6.5
             },
-            "actualizado": "2026-11-30 06:24"
+            "actualizado": "2026-12-01 14:28"
         },
         "Fuerteventura": {
             "bounds": [
@@ -151,16 +151,16 @@ const configWeb = {
             ],
             "fecha_sat": "2026-11-29",
             "n_parches": 16192,
-            "riesgo_max": 0.4816,
+            "riesgo_max": 0.4834,
             "tiempos": {
-                "descarga_satelite_s": 108.6,
-                "preprocesado_s": 3.1,
-                "descarga_meteo_s": 0.2,
-                "inferencia_s": 6.0,
-                "exportacion_s": 10.8
+                "descarga_satelite_s": 113.2,
+                "preprocesado_s": 3.4,
+                "descarga_meteo_s": 0.1,
+                "inferencia_s": 6.6,
+                "exportacion_s": 14.0
             },
-            "actualizado": "2026-11-30 06:24"
+            "actualizado": "2026-12-01 14:28"
         }
     },
-    "fecha_actualizacion": "2026-11-30 06:24"
+    "fecha_actualizacion": "2026-12-01 14:28"
 };
