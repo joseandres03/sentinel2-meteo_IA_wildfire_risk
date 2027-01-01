@@ -1,9 +1,9 @@
 {
-  "fecha_ejecucion": "2026-12-31 05:08",
+  "fecha_ejecucion": "2027-01-01 05:32",
   "islas": {
     "La Gomera": {
       "estado": "ok",
-      "duracion_s": 51.8,
+      "duracion_s": 37.2,
       "errores": [],
       "bounds": [
         [
@@ -17,19 +17,19 @@
       ],
       "fecha_sat": "2026-12-30",
       "n_parches": 1861,
-      "riesgo_max": 0.4624,
+      "riesgo_max": 0.4547,
       "tiempos": {
-        "descarga_satelite_s": 46.7,
-        "preprocesado_s": 1.1,
+        "descarga_satelite_s": 31.8,
+        "preprocesado_s": 1.0,
         "descarga_meteo_s": 0.1,
-        "inferencia_s": 1.4,
-        "exportacion_s": 2.4
+        "inferencia_s": 1.7,
+        "exportacion_s": 2.2
       },
-      "actualizado": "2026-12-31 05:08"
+      "actualizado": "2027-01-01 05:32"
     },
     "Tenerife": {
       "estado": "desactualizado",
-      "duracion_s": 288.9,
+      "duracion_s": 165.5,
       "errores": [
         "intento 1: EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode",
         "intento 2: EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode"
@@ -37,18 +37,39 @@
       "mapa_conservado_de": "2026-12-29 06:01"
     },
     "Gran Canaria": {
-      "estado": "desactualizado",
-      "duracion_s": 202.8,
+      "estado": "ok",
+      "duracion_s": 272.9,
       "errores": [
-        "intento 1: EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode",
-        "intento 2: EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode"
+        "intento 1: EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode"
       ],
-      "mapa_conservado_de": "2026-12-30 05:05"
+      "bounds": [
+        [
+          27.697980795215834,
+          -15.833736277659783
+        ],
+        [
+          28.18212529384355,
+          -15.358368388662361
+        ]
+      ],
+      "fecha_sat": "2026-12-30",
+      "n_parches": 7058,
+      "riesgo_max": 0.4517,
+      "tiempos": {
+        "descarga_satelite_s": 119.7,
+        "preprocesado_s": 2.0,
+        "descarga_meteo_s": 0.1,
+        "inferencia_s": 4.8,
+        "exportacion_s": 7.5
+      },
+      "actualizado": "2027-01-01 05:32"
     },
     "La Palma": {
       "estado": "ok",
-      "duracion_s": 116.4,
-      "errores": [],
+      "duracion_s": 225.8,
+      "errores": [
+        "intento 1: EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode"
+      ],
       "bounds": [
         [
           28.424068359344787,
@@ -61,19 +82,19 @@
       ],
       "fecha_sat": "2026-12-30",
       "n_parches": 3907,
-      "riesgo_max": 0.4149,
+      "riesgo_max": 0.4144,
       "tiempos": {
-        "descarga_satelite_s": 107.4,
-        "preprocesado_s": 1.5,
+        "descarga_satelite_s": 96.4,
+        "preprocesado_s": 1.4,
         "descarga_meteo_s": 0.1,
-        "inferencia_s": 2.1,
-        "exportacion_s": 5.0
+        "inferencia_s": 2.8,
+        "exportacion_s": 4.6
       },
-      "actualizado": "2026-12-31 05:08"
+      "actualizado": "2027-01-01 05:32"
     },
     "El Hierro": {
       "estado": "ok",
-      "duracion_s": 124.4,
+      "duracion_s": 103.5,
       "errores": [],
       "bounds": [
         [
@@ -87,28 +108,47 @@
       ],
       "fecha_sat": "2026-12-30",
       "n_parches": 2484,
-      "riesgo_max": 0.4209,
+      "riesgo_max": 0.4281,
       "tiempos": {
-        "descarga_satelite_s": 98.4,
+        "descarga_satelite_s": 76.9,
         "preprocesado_s": 1.0,
         "descarga_meteo_s": 20.2,
-        "inferencia_s": 1.5,
-        "exportacion_s": 3.0
+        "inferencia_s": 2.1,
+        "exportacion_s": 2.9
       },
-      "actualizado": "2026-12-31 05:08"
+      "actualizado": "2027-01-01 05:32"
     },
     "Lanzarote": {
-      "estado": "desactualizado",
-      "duracion_s": 221.8,
+      "estado": "ok",
+      "duracion_s": 192.0,
       "errores": [
-        "intento 1: EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode",
-        "intento 2: EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode"
+        "intento 1: EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode"
       ],
-      "mapa_conservado_de": "2026-12-29 06:01"
+      "bounds": [
+        [
+          28.823957180304102,
+          -13.914537070112212
+        ],
+        [
+          29.26600701888792,
+          -13.323056438785589
+        ]
+      ],
+      "fecha_sat": "2026-12-29",
+      "n_parches": 8543,
+      "riesgo_max": 0.4934,
+      "tiempos": {
+        "descarga_satelite_s": 79.2,
+        "preprocesado_s": 2.2,
+        "descarga_meteo_s": 0.1,
+        "inferencia_s": 5.5,
+        "exportacion_s": 9.4
+      },
+      "actualizado": "2027-01-01 05:32"
     },
     "Fuerteventura": {
       "estado": "desactualizado",
-      "duracion_s": 245.8,
+      "duracion_s": 224.9,
       "errores": [
         "intento 1: EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode",
         "intento 2: EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode"
@@ -116,7 +156,7 @@
       "mapa_conservado_de": "2026-12-29 06:01"
     }
   },
-  "duracion_total_s": 1251.9,
-  "islas_ok": 3,
-  "islas_desactualizadas": 4
+  "duracion_total_s": 1221.7,
+  "islas_ok": 5,
+  "islas_desactualizadas": 2
 }
